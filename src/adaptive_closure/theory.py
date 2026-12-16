@@ -39,8 +39,8 @@ def build_sequential_closure_indices(
 
     Returns list of (short_edge_indices, long_edge_index) tuples.
     """
-    if conn < 3:
-        raise ValueError(f"Connection level must be >= 3, got {conn}")
+    if conn < 2:
+        raise ValueError(f"Connection level must be >= 2, got {conn}")
 
     pair_to_idx: Dict[Tuple[str, str], int] = {}
     dates_set = set()

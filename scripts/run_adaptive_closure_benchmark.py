@@ -40,9 +40,9 @@ from adaptive_closure.zenodo_stack import download_fernandina_stack, load_ifgram
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--stride", type=int, default=2)
+    parser.add_argument("--stride", type=int, default=1)
     parser.add_argument("--device", default="cuda" if torch.cuda.is_available() else "cpu")
-    parser.add_argument("--conns", type=int, nargs="+", default=[3, 4, 5])
+    parser.add_argument("--conns", type=int, nargs="+", default=[2, 3])
     args = parser.parse_args()
 
     t0 = time.time()

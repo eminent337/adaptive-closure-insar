@@ -107,4 +107,4 @@ def test_velocity_bias_bound_physical_magnitude():
 
 def test_invalid_conn_raises():
     with pytest.raises(ValueError):
-        build_sequential_closure_indices([("20200101", "20200113")], conn=2)
+        build_sequential_closure_indices([("20200101", "20200113")], conn=1)

@@ -1,0 +1,50 @@
+{
+  "dataset": "FernandinaSenDT128 (MintPy Official Sentinel-1 ISCE2 Stack)",
+  "zenodo_doi": "10.5281/zenodo.3952953",
+  "num_acquisitions": 98,
+  "num_ifgrams": 288,
+  "mean_dt_days": 13.24,
+  "grid_shape": [
+    450,
+    600
+  ],
+  "valid_pixels": 270000,
+  "device": "cpu",
+  "gpu_name": "CPU",
+  "elapsed_seconds": 24.25,
+  "primary_conn": 3,
+  "per_connection_benchmark": {
+    "2": {
+      "num_loops": 96,
+      "mintpy_threshold_rad": 0.5554,
+      "mintpy_clean_pct": 99.66,
+      "mintpy_biased_pct": 0.34,
+      "mintpy_silent_low_amp_unmasked_pct": 30.14,
+      "adaptive_clean_pct": 68.53,
+      "adaptive_biased_pct": 1.33,
+      "adaptive_uncertain_pct": 30.14,
+      "mean_vif": 1.224,
+      "p95_vif": 1.627,
+      "mean_k_eff": 80.64,
+      "p95_abs_vel_bias_mm_yr": 47.67
+    },
+    "3": {
+      "num_loops": 95,
+      "mintpy_threshold_rad": 0.5583,
+      "mintpy_clean_pct": 99.9,
+      "mintpy_biased_pct": 0.1,
+      "mintpy_silent_low_amp_unmasked_pct": 31.87,
+      "adaptive_clean_pct": 65.29,
+      "adaptive_biased_pct": 2.85,
+      "adaptive_uncertain_pct": 31.87,
+      "mean_vif": 1.551,
+      "p95_vif": 2.28,
+      "mean_k_eff": 66.44,
+      "p95_abs_vel_bias_mm_yr": 90.59
+    }
+  },
+  "adaptive_conn_distribution_pct": {
+    "2": 32.0,
+    "3": 68.0
+  }
+}
