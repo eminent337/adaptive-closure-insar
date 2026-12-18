@@ -47,4 +47,4 @@ PYTHONPATH=src pytest -q
 python3 scripts/run_adaptive_closure_benchmark.py --stride 1 --conns 2 3
 ```
 
-Full mathematical formulation and research methodology are documented in [`docs/THEORY_AND_METHODOLOGY.md`](docs/THEORY_AND_METHODOLOGY.md).
+Full publication-grade manuscript and mathematical derivation are documented in [`docs/PROJECT_THESIS.md`](docs/PROJECT_THESIS.md) (with a concise summary in [`docs/THEORY_AND_METHODOLOGY.md`](docs/THEORY_AND_METHODOLOGY.md)).
