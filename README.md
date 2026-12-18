@@ -38,6 +38,8 @@ Evaluated head to head against the exact MintPy baseline on **288 real Sentinel-
 
 ![Adaptive-Closure-InSAR Architecture vs. MintPy Baseline](output/methodology_pipeline_diagram.png)
 
+![Fernandina Volcano Real InSAR Stack & Closure Observables](output/fernandina_insar_stack_diagnostics.png)
+
 ![MintPy Baseline vs. Adaptive-Closure-InSAR Risk Map](output/mintpy_vs_adaptive_risk_map.png)
 
 ![Bartlett/Newey-West VIF and Spatially Adaptive Connection Level](output/autocorr_vif_and_adaptive_nl.png)

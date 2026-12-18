@@ -92,6 +92,9 @@ We evaluate both methods directly on MintPy's official Sentinel-1 A/B benchmark 
 
 All calculations are implemented in vectorized PyTorch (`src/adaptive_closure/theory.py`) and executed via `scripts/run_adaptive_closure_benchmark.py --stride 1 --conns 2 3`, with `6/6` unit tests verified in `tests/test_adaptive_closure.py`. Complete machine readable metrics are stored in `output/benchmark_summary.json`.
 
+![Fernandina Volcano Real InSAR Stack & Closure Observables](../output/fernandina_insar_stack_diagnostics.png)
+*Figure 1a: Real Sentinel-1 ISCE2 observables over Fernandina Volcano (`450 x 600` native grid): (a) centered unwrapped phase for pair `20161108 to 20161120`, (b) mean spatial coherence across 288 interferograms, (c) circular mean sequential closure phase $\bar{\Phi}$ at $n_l = 3$, and (d) complex closure amplitude $R = |\bar{z}|$.*
+
 ---
 
 ## 4. Empirical Results and Discussion
