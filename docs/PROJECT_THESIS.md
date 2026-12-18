@@ -95,6 +95,12 @@ All calculations are implemented in vectorized PyTorch (`src/adaptive_closure/th
 ![Fernandina Volcano Real InSAR Stack & Closure Observables](../output/fernandina_insar_stack_diagnostics.png)
 *Figure 1a: Real Sentinel-1 ISCE2 observables over Fernandina Volcano (`450 x 600` native grid): (a) centered unwrapped phase for pair `20161108 to 20161120`, (b) mean spatial coherence across 288 interferograms, (c) circular mean sequential closure phase $\bar{\Phi}$ at $n_l = 3$, and (d) complex closure amplitude $R = |\bar{z}|$.*
 
+![Direct Visual Verification Against Published insarlab/MintPy-tutorial Web Results](../output/web_benchmark_comparison.png)
+*Figure 1b: Side by side verification comparing published images from `insarlab/MintPy-tutorial/workflows/smallbaselineApp.ipynb` (top row) against our pipeline on the exact `20180315_20180327` interferogram and `450 x 600` stack (bottom row, flipped horizontally to match MintPy descending-track `view.py` orientation).*
+
+![Ground-Truth Coastline Validation Against Official MintPy waterMask.h5](../output/official_mintpy_validation.png)
+*Figure 1c: Pixel level validation against MintPy's official `waterMask.h5` (`58.4%` land, `41.6%` ocean). MintPy's baseline falsely marks `99.89%` of ocean pixels as clean, whereas Adaptive Closure InSAR recovers `76.19%` of ocean pixels as Uncertain and achieves `99.71%` land coastline agreement.*
+
 ---
 
 ## 4. Empirical Results and Discussion
