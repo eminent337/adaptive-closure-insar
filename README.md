@@ -36,6 +36,8 @@ Evaluated head to head against the exact MintPy baseline on **288 real Sentinel-
 - **Zero Silent Decorrelated Approvals:** Correctly isolates **`31.87%`** of decorrelated ocean and steep rim pixels as `Class 2 (Uncertain)` rather than marking them clean.
 - **Adaptive Spatial Allocation:** Assigns **`68.0%`** of pixels to $n_l^* = 3$ and **`32.0%`** to $n_l^* = 2$.
 
+![Adaptive-Closure-InSAR Architecture vs. MintPy Baseline](output/methodology_pipeline_diagram.png)
+
 ![MintPy Baseline vs. Adaptive-Closure-InSAR Risk Map](output/mintpy_vs_adaptive_risk_map.png)
 
 ![Bartlett/Newey-West VIF and Spatially Adaptive Connection Level](output/autocorr_vif_and_adaptive_nl.png)

@@ -29,7 +29,10 @@ This study addresses all three issues without breaking compatibility with standa
 
 ---
 
-## 2. Mathematical Formulation
+## 2. Proposed Mathematical Formulation
+
+![Adaptive-Closure-InSAR Architecture vs. MintPy Baseline](../output/methodology_pipeline_diagram.png)
+*Figure 0: End to end pipeline contrasting MintPy's i.i.d. uniform noise baseline (red) with Adaptive Closure InSAR's Bartlett Newey West HAC variance inflation, three class epistemic risk classification, and spatially adaptive connection level selection (green).*
 
 ### 2.1 Sequential Closure Loops and Circular Summary
 
